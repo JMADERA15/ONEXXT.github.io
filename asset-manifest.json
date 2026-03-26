@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ONEXXT.github.io/static/css/main.374fed8d.css",
+    "main.js": "/ONEXXT.github.io/static/js/main.4b8ed473.js",
+    "static/js/453.b034d0d4.chunk.js": "/ONEXXT.github.io/static/js/453.b034d0d4.chunk.js",
+    "index.html": "/ONEXXT.github.io/index.html",
+    "main.374fed8d.css.map": "/ONEXXT.github.io/static/css/main.374fed8d.css.map",
+    "main.4b8ed473.js.map": "/ONEXXT.github.io/static/js/main.4b8ed473.js.map",
+    "453.b034d0d4.chunk.js.map": "/ONEXXT.github.io/static/js/453.b034d0d4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.374fed8d.css",
+    "static/js/main.4b8ed473.js"
+  ]
+}
